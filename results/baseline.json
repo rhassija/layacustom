@@ -1,0 +1,558 @@
+{
+  "n": 36,
+  "accuracy": 0.6666666666666666,
+  "ece": 0.10469166666666663,
+  "mean_confidence": 0.561975,
+  "confusion": {
+    "edge->edge": 6,
+    "edge->reporting": 6,
+    "reporting->edge": 1,
+    "reporting->reporting": 8,
+    "reporting->ticket": 3,
+    "ticket->edge": 2,
+    "ticket->ticket": 10
+  },
+  "abstain": 0,
+  "detail": [
+    {
+      "state": "Where can I download last quarter's sign-up report?",
+      "gold": "reporting",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.337,
+        "ticket": 0.5052,
+        "edge": 0.1578
+      },
+      "answer_confidence": 0.5052,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "Something is wrong with the nightly sync -- it failed three nights in a row. Log this as a ticket.",
+      "gold": "ticket",
+      "pred": "edge",
+      "probabilities": {
+        "reporting": 0.0789,
+        "ticket": 0.392,
+        "edge": 0.5292
+      },
+      "answer_confidence": 0.5292,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "Please create a change ticket to rotate the shared API key -- it was pasted in a public gist.",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.0513,
+        "ticket": 0.8697,
+        "edge": 0.079
+      },
+      "answer_confidence": 0.8697,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "Do the support metrics in the weekly report include chat and email?",
+      "gold": "reporting",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.5768,
+        "ticket": 0.1841,
+        "edge": 0.2391
+      },
+      "answer_confidence": 0.5768,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "I can't find the API usage report for March. Where does it live?",
+      "gold": "reporting",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.5449,
+        "ticket": 0.2231,
+        "edge": 0.232
+      },
+      "answer_confidence": 0.5449,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "There is a typo in the billing portal that says 'refunds are final'. I want a ticket for the fix.",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.0142,
+        "ticket": 0.9137,
+        "edge": 0.0721
+      },
+      "answer_confidence": 0.9137,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "There's a missing page 4 in the PDF export -- the page order jumps straight to 5.",
+      "gold": "edge",
+      "pred": "edge",
+      "probabilities": {
+        "reporting": 0.2787,
+        "ticket": 0.2015,
+        "edge": 0.5198
+      },
+      "answer_confidence": 0.5198,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The release notes link to a performance report -- is that the same one as in the wiki?",
+      "gold": "reporting",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.3224,
+        "ticket": 0.4703,
+        "edge": 0.2072
+      },
+      "answer_confidence": 0.4703,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "The backup job has been failing silently since Monday. Raise a ticket with severity high.",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.1347,
+        "ticket": 0.5717,
+        "edge": 0.2935
+      },
+      "answer_confidence": 0.5717,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "Our SLA credits for June were not applied. Please raise a billing ticket and reference the SLA clause.",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.0618,
+        "ticket": 0.6188,
+        "edge": 0.3194
+      },
+      "answer_confidence": 0.6188,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The report totals don't add up -- the sum of the regions is higher than the company row.",
+      "gold": "edge",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.5852,
+        "ticket": 0.1242,
+        "edge": 0.2906
+      },
+      "answer_confidence": 0.5852,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "The export took 40 minutes this time; usually it's under a minute.",
+      "gold": "edge",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.4363,
+        "ticket": 0.3088,
+        "edge": 0.2549
+      },
+      "answer_confidence": 0.4363,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "Where do I see the report template for the monthly review?",
+      "gold": "reporting",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.3371,
+        "ticket": 0.4888,
+        "edge": 0.1741
+      },
+      "answer_confidence": 0.4888,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "Our team's analytics pipeline stalled on the same partition twice. Can you open a ticket with the partition key?",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.0472,
+        "ticket": 0.8022,
+        "edge": 0.1506
+      },
+      "answer_confidence": 0.8022,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "What does the performance report say about page-load times after the upgrade?",
+      "gold": "reporting",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.6164,
+        "ticket": 0.1553,
+        "edge": 0.2283
+      },
+      "answer_confidence": 0.6164,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "Do we have a report comparing this year's support volume to last year's?",
+      "gold": "reporting",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.5077,
+        "ticket": 0.2838,
+        "edge": 0.2084
+      },
+      "answer_confidence": 0.5077,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "What time zone are the timestamps in the latency report?",
+      "gold": "reporting",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.5144,
+        "ticket": 0.3012,
+        "edge": 0.1844
+      },
+      "answer_confidence": 0.5144,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The widget throws a JS error on every page load since 2.3.1. File a bug ticket with the stack trace.",
+      "gold": "ticket",
+      "pred": "edge",
+      "probabilities": {
+        "reporting": 0.1518,
+        "ticket": 0.288,
+        "edge": 0.5602
+      },
+      "answer_confidence": 0.5602,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "I need the incident count by severity for the board pack -- is that in the monthly report?",
+      "gold": "reporting",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.4773,
+        "ticket": 0.3489,
+        "edge": 0.1738
+      },
+      "answer_confidence": 0.4773,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "API key rotation is unavailable in the console -- please create a ticket so the team can action it.",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.0743,
+        "ticket": 0.685,
+        "edge": 0.2407
+      },
+      "answer_confidence": 0.685,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The audit log export is missing events from 14:00-15:00 UTC. Log a ticket and flag it for the data team.",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.1663,
+        "ticket": 0.4301,
+        "edge": 0.4036
+      },
+      "answer_confidence": 0.4301,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "I need the customer impact report for the outage window for the postmortem.",
+      "gold": "reporting",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.4602,
+        "ticket": 0.3284,
+        "edge": 0.2113
+      },
+      "answer_confidence": 0.4602,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "Is the fraud review report still classified L2, or can I read it now?",
+      "gold": "reporting",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.4408,
+        "ticket": 0.3533,
+        "edge": 0.2059
+      },
+      "answer_confidence": 0.4408,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The backup report shows a gap in the audit trail for Nov 12. Is that expected?",
+      "gold": "reporting",
+      "pred": "edge",
+      "probabilities": {
+        "reporting": 0.3607,
+        "ticket": 0.2104,
+        "edge": 0.4289
+      },
+      "answer_confidence": 0.4289,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "A customer's PII is showing in a support email footer. Please open a security ticket immediately.",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.0659,
+        "ticket": 0.7942,
+        "edge": 0.14
+      },
+      "answer_confidence": 0.7942,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "It looks like the timezone conversion in the report is off by a few hours.",
+      "gold": "edge",
+      "pred": "edge",
+      "probabilities": {
+        "reporting": 0.3311,
+        "ticket": 0.2769,
+        "edge": 0.392
+      },
+      "answer_confidence": 0.392,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The monthly summary numbers look off compared to last quarter.",
+      "gold": "edge",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.6582,
+        "ticket": 0.1057,
+        "edge": 0.2361
+      },
+      "answer_confidence": 0.6582,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "Please create a ticket to increase the row limit on the export API.",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.0213,
+        "ticket": 0.9517,
+        "edge": 0.027
+      },
+      "answer_confidence": 0.9517,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "I need a change request opened to bump the API rate limit for our team.",
+      "gold": "ticket",
+      "pred": "ticket",
+      "probabilities": {
+        "reporting": 0.1164,
+        "ticket": 0.6417,
+        "edge": 0.2419
+      },
+      "answer_confidence": 0.6417,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The portal is slow to load the analytics view for our team.",
+      "gold": "edge",
+      "pred": "edge",
+      "probabilities": {
+        "reporting": 0.2381,
+        "ticket": 0.3789,
+        "edge": 0.383
+      },
+      "answer_confidence": 0.383,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The report renders, but the charts are missing on the payments tab.",
+      "gold": "edge",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.5247,
+        "ticket": 0.1242,
+        "edge": 0.3512
+      },
+      "answer_confidence": 0.5247,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "I notice the report omits the on-call roster section that was there in May.",
+      "gold": "edge",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.5243,
+        "ticket": 0.2226,
+        "edge": 0.2531
+      },
+      "answer_confidence": 0.5243,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    },
+    {
+      "state": "The staging API is returning 401 for a token that should still be valid.",
+      "gold": "edge",
+      "pred": "edge",
+      "probabilities": {
+        "reporting": 0.1632,
+        "ticket": 0.3021,
+        "edge": 0.5347
+      },
+      "answer_confidence": 0.5347,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The API is occasionally returning 429 even though we're well under our quota.",
+      "gold": "edge",
+      "pred": "edge",
+      "probabilities": {
+        "reporting": 0.3031,
+        "ticket": 0.3457,
+        "edge": 0.3512
+      },
+      "answer_confidence": 0.3512,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "We had a spike in errors over the weekend that I couldn't fully account for.",
+      "gold": "edge",
+      "pred": "edge",
+      "probabilities": {
+        "reporting": 0.1934,
+        "ticket": 0.3395,
+        "edge": 0.4671
+      },
+      "answer_confidence": 0.4671,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": true
+    },
+    {
+      "state": "The dashboard widget shows a different total than the report generated for the same day.",
+      "gold": "edge",
+      "pred": "reporting",
+      "probabilities": {
+        "reporting": 0.4547,
+        "ticket": 0.3477,
+        "edge": 0.1976
+      },
+      "answer_confidence": 0.4547,
+      "abstain": false,
+      "unbound": false,
+      "route": null,
+      "correct": false
+    }
+  ]
+}
